@@ -7,3 +7,5 @@ Our first goal is to run [AMAAI Lab’s Text2midi](https://github.com/AMAAI-Lab/
 Model weights will stay separate from the software. Once the model files are on your machine, you should be able to generate MIDI offline without Python or a GPU.
 
 **Status** — Early development. No runnable build is available yet.
+
+The [CPU pilot plan](docs/plan.md) covers the proposed API, how we will test compatibility with the original model and what a release must pass.
