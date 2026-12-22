@@ -1,0 +1,17 @@
+{
+  "prompt": "A relaxed evening jazz session",
+  "seed": { "fixed": 133 },
+  "temperature": { "fixed": 0.9 },
+  "token_budget": { "exact": 512 },
+  "preference_strategy": "weighted",
+  "require": [
+    { "instruments": { "at_least": [{ "program": 0 }] } },
+    { "instruments": { "exclude": [{ "program": 30 }] } },
+    { "tempo": { "between": { "start": 100, "end": 130 } } }
+  ],
+  "prefer": [
+    { "rule": { "instruments": { "at_least": [{ "program": 65 }] } }, "weight": 10 },
+    { "rule": { "tempo": { "exact": 110 } }, "weight": 8 },
+    { "rule": { "meter": { "exact": "4/4" } }, "weight": 5 }
+  ]
+}

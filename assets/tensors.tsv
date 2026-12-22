@@ -1,0 +1,406 @@
+input_emb.weight	87680	524	768
+pos_encoder.pe	1697536	2048	1	768
+encoder.shared.weight	231570048	32128	768
+encoder.encoder.embed_tokens.weight	231570048	32128	768
+encoder.encoder.block.0.layer.0.SelfAttention.q.weight	519268864	768	768
+encoder.encoder.block.0.layer.0.SelfAttention.k.weight	701197696	768	768
+encoder.encoder.block.0.layer.0.SelfAttention.v.weight	735857024	768	768
+encoder.encoder.block.0.layer.0.SelfAttention.o.weight	768894720	768	768
+encoder.encoder.block.0.layer.0.SelfAttention.relative_attention_bias.weight	801932416	32	12
+encoder.encoder.block.0.layer.0.layer_norm.weight	832612352	768
+encoder.encoder.block.0.layer.1.DenseReluDense.wi_0.weight	860937600	2048	768
+encoder.encoder.block.0.layer.1.DenseReluDense.wi_1.weight	7989120	2048	768
+encoder.encoder.block.0.layer.1.DenseReluDense.wo.weight	48891136	768	2048
+encoder.encoder.block.0.layer.1.layer_norm.weight	83513984	768
+encoder.encoder.block.1.layer.0.SelfAttention.q.weight	93767680	768	768
+encoder.encoder.block.1.layer.0.SelfAttention.k.weight	114238848	768	768
+encoder.encoder.block.1.layer.0.SelfAttention.v.weight	135498496	768	768
+encoder.encoder.block.1.layer.0.SelfAttention.o.weight	144176256	768	768
+encoder.encoder.block.1.layer.0.layer_norm.weight	171722240	768
+encoder.encoder.block.1.layer.1.DenseReluDense.wi_0.weight	188263296	2048	768
+encoder.encoder.block.1.layer.1.DenseReluDense.wi_1.weight	203235584	2048	768
+encoder.encoder.block.1.layer.1.DenseReluDense.wo.weight	330267392	768	2048
+encoder.encoder.block.1.layer.1.layer_norm.weight	346809472	768
+encoder.encoder.block.2.layer.0.SelfAttention.q.weight	364924416	768	768
+encoder.encoder.block.2.layer.0.SelfAttention.k.weight	386184064	768	768
+encoder.encoder.block.2.layer.0.SelfAttention.v.weight	394861824	768	768
+encoder.encoder.block.2.layer.0.SelfAttention.o.weight	422407808	768	768
+encoder.encoder.block.2.layer.0.layer_norm.weight	441305088	768
+encoder.encoder.block.2.layer.1.DenseReluDense.wi_0.weight	449988992	2048	768
+encoder.encoder.block.2.layer.1.DenseReluDense.wi_1.weight	478323456	2048	768
+encoder.encoder.block.2.layer.1.DenseReluDense.wo.weight	494865536	768	2048
+encoder.encoder.block.2.layer.1.layer_norm.weight	521628288	768
+encoder.encoder.block.3.layer.0.SelfAttention.q.weight	540531712	768	768
+encoder.encoder.block.3.layer.0.SelfAttention.k.weight	549209472	768	768
+encoder.encoder.block.3.layer.0.SelfAttention.v.weight	576755456	768	768
+encoder.encoder.block.3.layer.0.SelfAttention.o.weight	595652736	768	768
+encoder.encoder.block.3.layer.0.layer_norm.weight	606692864	768
+encoder.encoder.block.3.layer.1.DenseReluDense.wi_0.weight	628738944	2048	768
+encoder.encoder.block.3.layer.1.DenseReluDense.wi_1.weight	645281024	2048	768
+encoder.encoder.block.3.layer.1.DenseReluDense.wo.weight	669684352	768	2048
+encoder.encoder.block.3.layer.1.layer_norm.weight	694876160	768
+encoder.encoder.block.4.layer.0.SelfAttention.q.weight	703557120	768	768
+encoder.encoder.block.4.layer.0.SelfAttention.k.weight	707538176	768	768
+encoder.encoder.block.4.layer.0.SelfAttention.v.weight	709897600	768	768
+encoder.encoder.block.4.layer.0.SelfAttention.o.weight	712257024	768	768
+encoder.encoder.block.4.layer.0.layer_norm.weight	714616448	768
+encoder.encoder.block.4.layer.1.DenseReluDense.wi_0.weight	714619648	2048	768
+encoder.encoder.block.4.layer.1.DenseReluDense.wi_1.weight	720911232	2048	768
+encoder.encoder.block.4.layer.1.DenseReluDense.wo.weight	727202816	768	2048
+encoder.encoder.block.4.layer.1.layer_norm.weight	733494400	768
+encoder.encoder.block.5.layer.0.SelfAttention.q.weight	733497600	768	768
+encoder.encoder.block.5.layer.0.SelfAttention.k.weight	738216448	768	768
+encoder.encoder.block.5.layer.0.SelfAttention.v.weight	740575872	768	768
+encoder.encoder.block.5.layer.0.SelfAttention.o.weight	742935296	768	768
+encoder.encoder.block.5.layer.0.layer_norm.weight	745294720	768
+encoder.encoder.block.5.layer.1.DenseReluDense.wi_0.weight	745297920	2048	768
+encoder.encoder.block.5.layer.1.DenseReluDense.wi_1.weight	751589504	2048	768
+encoder.encoder.block.5.layer.1.DenseReluDense.wo.weight	757881088	768	2048
+encoder.encoder.block.5.layer.1.layer_norm.weight	764172672	768
+encoder.encoder.block.6.layer.0.SelfAttention.q.weight	764175872	768	768
+encoder.encoder.block.6.layer.0.SelfAttention.k.weight	766535296	768	768
+encoder.encoder.block.6.layer.0.SelfAttention.v.weight	771254144	768	768
+encoder.encoder.block.6.layer.0.SelfAttention.o.weight	773613568	768	768
+encoder.encoder.block.6.layer.0.layer_norm.weight	775972992	768
+encoder.encoder.block.6.layer.1.DenseReluDense.wi_0.weight	775976192	2048	768
+encoder.encoder.block.6.layer.1.DenseReluDense.wi_1.weight	782267776	2048	768
+encoder.encoder.block.6.layer.1.DenseReluDense.wo.weight	788559360	768	2048
+encoder.encoder.block.6.layer.1.layer_norm.weight	794850944	768
+encoder.encoder.block.7.layer.0.SelfAttention.q.weight	794854144	768	768
+encoder.encoder.block.7.layer.0.SelfAttention.k.weight	797213568	768	768
+encoder.encoder.block.7.layer.0.SelfAttention.v.weight	799572992	768	768
+encoder.encoder.block.7.layer.0.SelfAttention.o.weight	801934080	768	768
+encoder.encoder.block.7.layer.0.layer_norm.weight	804293504	768
+encoder.encoder.block.7.layer.1.DenseReluDense.wi_0.weight	804296704	2048	768
+encoder.encoder.block.7.layer.1.DenseReluDense.wi_1.weight	810588288	2048	768
+encoder.encoder.block.7.layer.1.DenseReluDense.wo.weight	816879872	768	2048
+encoder.encoder.block.7.layer.1.layer_norm.weight	823171456	768
+encoder.encoder.block.8.layer.0.SelfAttention.q.weight	823174656	768	768
+encoder.encoder.block.8.layer.0.SelfAttention.k.weight	825534080	768	768
+encoder.encoder.block.8.layer.0.SelfAttention.v.weight	827893504	768	768
+encoder.encoder.block.8.layer.0.SelfAttention.o.weight	830252928	768	768
+encoder.encoder.block.8.layer.0.layer_norm.weight	832615552	768
+encoder.encoder.block.8.layer.1.DenseReluDense.wi_0.weight	832618752	2048	768
+encoder.encoder.block.8.layer.1.DenseReluDense.wi_1.weight	838910336	2048	768
+encoder.encoder.block.8.layer.1.DenseReluDense.wo.weight	845201920	768	2048
+encoder.encoder.block.8.layer.1.layer_norm.weight	851493504	768
+encoder.encoder.block.9.layer.0.SelfAttention.q.weight	851496704	768	768
+encoder.encoder.block.9.layer.0.SelfAttention.k.weight	853856128	768	768
+encoder.encoder.block.9.layer.0.SelfAttention.v.weight	856215552	768	768
+encoder.encoder.block.9.layer.0.SelfAttention.o.weight	858574976	768	768
+encoder.encoder.block.9.layer.0.layer_norm.weight	860934400	768
+encoder.encoder.block.9.layer.1.DenseReluDense.wi_0.weight	867229184	2048	768
+encoder.encoder.block.9.layer.1.DenseReluDense.wi_1.weight	873520768	2048	768
+encoder.encoder.block.9.layer.1.DenseReluDense.wo.weight	879812352	768	2048
+encoder.encoder.block.9.layer.1.layer_norm.weight	886103936	768
+encoder.encoder.block.10.layer.0.SelfAttention.q.weight	886107136	768	768
+encoder.encoder.block.10.layer.0.SelfAttention.k.weight	888466560	768	768
+encoder.encoder.block.10.layer.0.SelfAttention.v.weight	890825984	768	768
+encoder.encoder.block.10.layer.0.SelfAttention.o.weight	893185408	768	768
+encoder.encoder.block.10.layer.0.layer_norm.weight	895544832	768
+encoder.encoder.block.10.layer.1.DenseReluDense.wi_0.weight	895548032	2048	768
+encoder.encoder.block.10.layer.1.DenseReluDense.wi_1.weight	14280704	2048	768
+encoder.encoder.block.10.layer.1.DenseReluDense.wo.weight	20572288	768	2048
+encoder.encoder.block.10.layer.1.layer_norm.weight	26863872	768
+encoder.encoder.block.11.layer.0.SelfAttention.q.weight	26867072	768	768
+encoder.encoder.block.11.layer.0.SelfAttention.k.weight	29226496	768	768
+encoder.encoder.block.11.layer.0.SelfAttention.v.weight	31585920	768	768
+encoder.encoder.block.11.layer.0.SelfAttention.o.weight	33945344	768	768
+encoder.encoder.block.11.layer.0.layer_norm.weight	36304768	768
+encoder.encoder.block.11.layer.1.DenseReluDense.wi_0.weight	36307968	2048	768
+encoder.encoder.block.11.layer.1.DenseReluDense.wi_1.weight	42599552	2048	768
+encoder.encoder.block.11.layer.1.DenseReluDense.wo.weight	55182720	768	2048
+encoder.encoder.block.11.layer.1.layer_norm.weight	61474304	768
+encoder.encoder.final_layer_norm.weight	61477504	768
+decoder.layers.0.self_attn.to_qkv.weight	61480704	2304	768
+decoder.layers.0.self_attn.to_out.weight	68558720	768	768
+decoder.layers.0.multihead_attn.in_proj_weight	70918144	2304	768
+decoder.layers.0.multihead_attn.in_proj_bias	77996160	2304
+decoder.layers.0.multihead_attn.out_proj.weight	78005504	768	768
+decoder.layers.0.multihead_attn.out_proj.bias	80364928	768
+decoder.layers.0.linear1.weight	80368128	1024	768
+decoder.layers.0.linear1.bias	83517184	1024
+decoder.layers.0.linear2.weight	83521408	768	1024
+decoder.layers.0.linear2.bias	86667264	768
+decoder.layers.0.norm1.weight	86670464	768
+decoder.layers.0.norm1.bias	86673664	768
+decoder.layers.0.norm2.weight	86676864	768
+decoder.layers.0.norm2.bias	86680064	768
+decoder.layers.0.norm3.weight	86683264	768
+decoder.layers.0.norm3.bias	86686464	768
+decoder.layers.1.self_attn.to_qkv.weight	86689664	2304	768
+decoder.layers.1.self_attn.to_out.weight	96127104	768	768
+decoder.layers.1.multihead_attn.in_proj_weight	98486528	2304	768
+decoder.layers.1.multihead_attn.in_proj_bias	105564544	2304
+decoder.layers.1.multihead_attn.out_proj.weight	105573888	768	768
+decoder.layers.1.multihead_attn.out_proj.bias	107933312	768
+decoder.layers.1.linear1.weight	107936512	1024	768
+decoder.layers.1.linear1.bias	111082368	1024
+decoder.layers.1.linear2.weight	111086592	768	1024
+decoder.layers.1.linear2.bias	114232448	768
+decoder.layers.1.norm1.weight	114235648	768
+decoder.layers.1.norm1.bias	116598272	768
+decoder.layers.1.norm2.weight	116601472	768
+decoder.layers.1.norm2.bias	116604672	768
+decoder.layers.1.norm3.weight	116607872	768
+decoder.layers.1.norm3.bias	116611072	768
+decoder.layers.2.self_attn.to_qkv.weight	116614272	2304	768
+decoder.layers.2.self_attn.to_out.weight	123692288	768	768
+decoder.layers.2.multihead_attn.in_proj_weight	126051712	2304	768
+decoder.layers.2.multihead_attn.in_proj_bias	133129728	2304
+decoder.layers.2.multihead_attn.out_proj.weight	133139072	768	768
+decoder.layers.2.multihead_attn.out_proj.bias	137857920	768
+decoder.layers.2.linear1.weight	137861120	1024	768
+decoder.layers.2.linear1.bias	141006976	1024
+decoder.layers.2.linear2.weight	141011200	768	1024
+decoder.layers.2.linear2.bias	144157056	768
+decoder.layers.2.norm1.weight	144160256	768
+decoder.layers.2.norm1.bias	144163456	768
+decoder.layers.2.norm2.weight	144166656	768
+decoder.layers.2.norm2.bias	144169856	768
+decoder.layers.2.norm3.weight	144173056	768
+decoder.layers.2.norm3.bias	146535680	768
+decoder.layers.3.self_attn.to_qkv.weight	146538880	2304	768
+decoder.layers.3.self_attn.to_out.weight	153616896	768	768
+decoder.layers.3.multihead_attn.in_proj_weight	155976320	2304	768
+decoder.layers.3.multihead_attn.in_proj_bias	163054336	2304
+decoder.layers.3.multihead_attn.out_proj.weight	163063680	768	768
+decoder.layers.3.multihead_attn.out_proj.bias	165423104	768
+decoder.layers.3.linear1.weight	165426304	1024	768
+decoder.layers.3.linear1.bias	168572160	1024
+decoder.layers.3.linear2.weight	168576384	768	1024
+decoder.layers.3.linear2.bias	171725440	768
+decoder.layers.3.norm1.weight	171728640	768
+decoder.layers.3.norm1.bias	171731840	768
+decoder.layers.3.norm2.weight	171735040	768
+decoder.layers.3.norm2.bias	171738240	768
+decoder.layers.3.norm3.weight	171741440	768
+decoder.layers.3.norm3.bias	171744640	768
+decoder.layers.4.self_attn.to_qkv.weight	171747840	2304	768
+decoder.layers.4.self_attn.to_out.weight	178825856	768	768
+decoder.layers.4.multihead_attn.in_proj_weight	181185280	2304	768
+decoder.layers.4.multihead_attn.in_proj_bias	194554880	2304
+decoder.layers.4.multihead_attn.out_proj.weight	194564224	768	768
+decoder.layers.4.multihead_attn.out_proj.bias	196923648	768
+decoder.layers.4.linear1.weight	196926848	1024	768
+decoder.layers.4.linear1.bias	200072704	1024
+decoder.layers.4.linear2.weight	200076928	768	1024
+decoder.layers.4.linear2.bias	203222784	768
+decoder.layers.4.norm1.weight	203225984	768
+decoder.layers.4.norm1.bias	203229184	768
+decoder.layers.4.norm2.weight	203232384	768
+decoder.layers.4.norm2.bias	209527168	768
+decoder.layers.4.norm3.weight	209530368	768
+decoder.layers.4.norm3.bias	209533568	768
+decoder.layers.5.self_attn.to_qkv.weight	209536768	2304	768
+decoder.layers.5.self_attn.to_out.weight	216614784	768	768
+decoder.layers.5.multihead_attn.in_proj_weight	218974208	2304	768
+decoder.layers.5.multihead_attn.in_proj_bias	226052224	2304
+decoder.layers.5.multihead_attn.out_proj.weight	226061568	768	768
+decoder.layers.5.multihead_attn.out_proj.bias	228420992	768
+decoder.layers.5.linear1.weight	228424192	1024	768
+decoder.layers.5.linear1.bias	336558976	1024
+decoder.layers.5.linear2.weight	336563200	768	1024
+decoder.layers.5.linear2.bias	339709056	768
+decoder.layers.5.norm1.weight	339712256	768
+decoder.layers.5.norm1.bias	339715456	768
+decoder.layers.5.norm2.weight	339718656	768
+decoder.layers.5.norm2.bias	339721856	768
+decoder.layers.5.norm3.weight	339725056	768
+decoder.layers.5.norm3.bias	339728256	768
+decoder.layers.6.self_attn.to_qkv.weight	339731456	2304	768
+decoder.layers.6.self_attn.to_out.weight	346812672	768	768
+decoder.layers.6.multihead_attn.in_proj_weight	349172096	2304	768
+decoder.layers.6.multihead_attn.in_proj_bias	356250112	2304
+decoder.layers.6.multihead_attn.out_proj.weight	356259456	768	768
+decoder.layers.6.multihead_attn.out_proj.bias	358618880	768
+decoder.layers.6.linear1.weight	358622080	1024	768
+decoder.layers.6.linear1.bias	361767936	1024
+decoder.layers.6.linear2.weight	361772160	768	1024
+decoder.layers.6.linear2.bias	364918016	768
+decoder.layers.6.norm1.weight	364921216	768
+decoder.layers.6.norm1.bias	367283840	768
+decoder.layers.6.norm2.weight	367287040	768
+decoder.layers.6.norm2.bias	367290240	768
+decoder.layers.6.norm3.weight	367293440	768
+decoder.layers.6.norm3.bias	367296640	768
+decoder.layers.7.self_attn.to_qkv.weight	367299840	2304	768
+decoder.layers.7.self_attn.to_out.weight	374377856	768	768
+decoder.layers.7.multihead_attn.in_proj_weight	376737280	2304	768
+decoder.layers.7.multihead_attn.in_proj_bias	383815296	2304
+decoder.layers.7.multihead_attn.out_proj.weight	383824640	768	768
+decoder.layers.7.multihead_attn.out_proj.bias	388543488	768
+decoder.layers.7.linear1.weight	388546688	1024	768
+decoder.layers.7.linear1.bias	391692544	1024
+decoder.layers.7.linear2.weight	391696768	768	1024
+decoder.layers.7.linear2.bias	394842624	768
+decoder.layers.7.norm1.weight	394845824	768
+decoder.layers.7.norm1.bias	394849024	768
+decoder.layers.7.norm2.weight	394852224	768
+decoder.layers.7.norm2.bias	394855424	768
+decoder.layers.7.norm3.weight	394858624	768
+decoder.layers.7.norm3.bias	397221248	768
+decoder.layers.8.self_attn.to_qkv.weight	397224448	2304	768
+decoder.layers.8.self_attn.to_out.weight	404302464	768	768
+decoder.layers.8.multihead_attn.in_proj_weight	406661888	2304	768
+decoder.layers.8.multihead_attn.in_proj_bias	413739904	2304
+decoder.layers.8.multihead_attn.out_proj.weight	413749248	768	768
+decoder.layers.8.multihead_attn.out_proj.bias	416108672	768
+decoder.layers.8.linear1.weight	416111872	1024	768
+decoder.layers.8.linear1.bias	419257728	1024
+decoder.layers.8.linear2.weight	419261952	768	1024
+decoder.layers.8.linear2.bias	424767232	768
+decoder.layers.8.norm1.weight	424770432	768
+decoder.layers.8.norm1.bias	424773632	768
+decoder.layers.8.norm2.weight	424776832	768
+decoder.layers.8.norm2.bias	424780032	768
+decoder.layers.8.norm3.weight	424783232	768
+decoder.layers.8.norm3.bias	424786432	768
+decoder.layers.9.self_attn.to_qkv.weight	424789632	2304	768
+decoder.layers.9.self_attn.to_out.weight	431867648	768	768
+decoder.layers.9.multihead_attn.in_proj_weight	434227072	2304	768
+decoder.layers.9.multihead_attn.in_proj_bias	441308288	2304
+decoder.layers.9.multihead_attn.out_proj.weight	441317632	768	768
+decoder.layers.9.multihead_attn.out_proj.bias	443677056	768
+decoder.layers.9.linear1.weight	443680256	1024	768
+decoder.layers.9.linear1.bias	446826112	1024
+decoder.layers.9.linear2.weight	446830336	768	1024
+decoder.layers.9.linear2.bias	449976192	768
+decoder.layers.9.norm1.weight	449979392	768
+decoder.layers.9.norm1.bias	449982592	768
+decoder.layers.9.norm2.weight	449985792	768
+decoder.layers.9.norm2.bias	456280576	768
+decoder.layers.9.norm3.weight	456283776	768
+decoder.layers.9.norm3.bias	456286976	768
+decoder.layers.10.self_attn.to_qkv.weight	456290176	2304	768
+decoder.layers.10.self_attn.to_out.weight	463368192	768	768
+decoder.layers.10.multihead_attn.in_proj_weight	465727616	2304	768
+decoder.layers.10.multihead_attn.in_proj_bias	472805632	2304
+decoder.layers.10.multihead_attn.out_proj.weight	472814976	768	768
+decoder.layers.10.multihead_attn.out_proj.bias	475174400	768
+decoder.layers.10.linear1.weight	475177600	1024	768
+decoder.layers.10.linear1.bias	484615040	1024
+decoder.layers.10.linear2.weight	484619264	768	1024
+decoder.layers.10.linear2.bias	487765120	768
+decoder.layers.10.norm1.weight	487768320	768
+decoder.layers.10.norm1.bias	487771520	768
+decoder.layers.10.norm2.weight	487774720	768
+decoder.layers.10.norm2.bias	487777920	768
+decoder.layers.10.norm3.weight	487781120	768
+decoder.layers.10.norm3.bias	487784320	768
+decoder.layers.11.self_attn.to_qkv.weight	487787520	2304	768
+decoder.layers.11.self_attn.to_out.weight	501157120	768	768
+decoder.layers.11.multihead_attn.in_proj_weight	503516544	2304	768
+decoder.layers.11.multihead_attn.in_proj_bias	510594560	2304
+decoder.layers.11.multihead_attn.out_proj.weight	510603904	768	768
+decoder.layers.11.multihead_attn.out_proj.bias	512963328	768
+decoder.layers.11.linear1.weight	512966528	1024	768
+decoder.layers.11.linear1.bias	516112384	1024
+decoder.layers.11.linear2.weight	516116608	768	1024
+decoder.layers.11.linear2.bias	519262464	768
+decoder.layers.11.norm1.weight	519265664	768
+decoder.layers.11.norm1.bias	521631488	768
+decoder.layers.11.norm2.weight	521634688	768
+decoder.layers.11.norm2.bias	521637888	768
+decoder.layers.11.norm3.weight	521641088	768
+decoder.layers.11.norm3.bias	521644288	768
+decoder.layers.12.self_attn.to_qkv.weight	521647488	2304	768
+decoder.layers.12.self_attn.to_out.weight	528725504	768	768
+decoder.layers.12.multihead_attn.in_proj_weight	531084928	2304	768
+decoder.layers.12.multihead_attn.in_proj_bias	538162944	2304
+decoder.layers.12.multihead_attn.out_proj.weight	538172288	768	768
+decoder.layers.12.multihead_attn.out_proj.bias	542891136	768
+decoder.layers.12.linear1.weight	542894336	1024	768
+decoder.layers.12.linear1.bias	546040192	1024
+decoder.layers.12.linear2.weight	546044416	768	1024
+decoder.layers.12.linear2.bias	549190272	768
+decoder.layers.12.norm1.weight	549193472	768
+decoder.layers.12.norm1.bias	549196672	768
+decoder.layers.12.norm2.weight	549199872	768
+decoder.layers.12.norm2.bias	549203072	768
+decoder.layers.12.norm3.weight	549206272	768
+decoder.layers.12.norm3.bias	551568896	768
+decoder.layers.13.self_attn.to_qkv.weight	551572096	2304	768
+decoder.layers.13.self_attn.to_out.weight	558650112	768	768
+decoder.layers.13.multihead_attn.in_proj_weight	561009536	2304	768
+decoder.layers.13.multihead_attn.in_proj_bias	568087552	2304
+decoder.layers.13.multihead_attn.out_proj.weight	568096896	768	768
+decoder.layers.13.multihead_attn.out_proj.bias	570456320	768
+decoder.layers.13.linear1.weight	570459520	1024	768
+decoder.layers.13.linear1.bias	573605376	1024
+decoder.layers.13.linear2.weight	573609600	768	1024
+decoder.layers.13.linear2.bias	579114880	768
+decoder.layers.13.norm1.weight	579118080	768
+decoder.layers.13.norm1.bias	579121280	768
+decoder.layers.13.norm2.weight	579124480	768
+decoder.layers.13.norm2.bias	579127680	768
+decoder.layers.13.norm3.weight	579130880	768
+decoder.layers.13.norm3.bias	579134080	768
+decoder.layers.14.self_attn.to_qkv.weight	579137280	2304	768
+decoder.layers.14.self_attn.to_out.weight	586215296	768	768
+decoder.layers.14.multihead_attn.in_proj_weight	588574720	2304	768
+decoder.layers.14.multihead_attn.in_proj_bias	598012160	2304
+decoder.layers.14.multihead_attn.out_proj.weight	598021504	768	768
+decoder.layers.14.multihead_attn.out_proj.bias	600380928	768
+decoder.layers.14.linear1.weight	600384128	1024	768
+decoder.layers.14.linear1.bias	603529984	1024
+decoder.layers.14.linear2.weight	603534208	768	1024
+decoder.layers.14.linear2.bias	606680064	768
+decoder.layers.14.norm1.weight	606683264	768
+decoder.layers.14.norm1.bias	606686464	768
+decoder.layers.14.norm2.weight	606689664	768
+decoder.layers.14.norm2.bias	606696064	768
+decoder.layers.14.norm3.weight	606699264	768
+decoder.layers.14.norm3.bias	606702464	768
+decoder.layers.15.self_attn.to_qkv.weight	606705664	2304	768
+decoder.layers.15.self_attn.to_out.weight	613783680	768	768
+decoder.layers.15.multihead_attn.in_proj_weight	616143104	2304	768
+decoder.layers.15.multihead_attn.in_proj_bias	623221120	2304
+decoder.layers.15.multihead_attn.out_proj.weight	623230464	768	768
+decoder.layers.15.multihead_attn.out_proj.bias	625589888	768
+decoder.layers.15.linear1.weight	625593088	1024	768
+decoder.layers.15.linear1.bias	635030528	1024
+decoder.layers.15.linear2.weight	635034752	768	1024
+decoder.layers.15.linear2.bias	638180608	768
+decoder.layers.15.norm1.weight	638183808	768
+decoder.layers.15.norm1.bias	638187008	768
+decoder.layers.15.norm2.weight	638190208	768
+decoder.layers.15.norm2.bias	638193408	768
+decoder.layers.15.norm3.weight	638196608	768
+decoder.layers.15.norm3.bias	638199808	768
+decoder.layers.16.self_attn.to_qkv.weight	638203008	2304	768
+decoder.layers.16.self_attn.to_out.weight	651572608	768	768
+decoder.layers.16.multihead_attn.in_proj_weight	653932032	2304	768
+decoder.layers.16.multihead_attn.in_proj_bias	661010048	2304
+decoder.layers.16.multihead_attn.out_proj.weight	661019392	768	768
+decoder.layers.16.multihead_attn.out_proj.bias	663378816	768
+decoder.layers.16.linear1.weight	663382016	1024	768
+decoder.layers.16.linear1.bias	666527872	1024
+decoder.layers.16.linear2.weight	666532096	768	1024
+decoder.layers.16.linear2.bias	669677952	768
+decoder.layers.16.norm1.weight	669681152	768
+decoder.layers.16.norm1.bias	675975936	768
+decoder.layers.16.norm2.weight	675979136	768
+decoder.layers.16.norm2.bias	675982336	768
+decoder.layers.16.norm3.weight	675985536	768
+decoder.layers.16.norm3.bias	675988736	768
+decoder.layers.17.self_attn.to_qkv.weight	675991936	2304	768
+decoder.layers.17.self_attn.to_out.weight	683069952	768	768
+decoder.layers.17.multihead_attn.in_proj_weight	685429376	2304	768
+decoder.layers.17.multihead_attn.in_proj_bias	692507392	2304
+decoder.layers.17.multihead_attn.out_proj.weight	692516736	768	768
+decoder.layers.17.multihead_attn.out_proj.bias	694879360	768
+decoder.layers.17.linear1.weight	694882560	1024	768
+decoder.layers.17.linear1.bias	698028416	1024
+decoder.layers.17.linear2.weight	698032640	768	1024
+decoder.layers.17.linear2.bias	701178496	768
+decoder.layers.17.norm1.weight	701181696	768
+decoder.layers.17.norm1.bias	701184896	768
+decoder.layers.17.norm2.weight	701188096	768
+decoder.layers.17.norm2.bias	701191296	768
+decoder.layers.17.norm3.weight	701194496	768
+decoder.layers.17.norm3.bias	705916544	768
+decoder.norm.weight	705919744	768
+decoder.norm.bias	705922944	768
+projection.weight	705926144	524	768
+projection.bias	707536000	524

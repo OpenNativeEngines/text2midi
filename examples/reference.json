@@ -1,0 +1,12 @@
+{
+  "prompt": "A melodic electronic piece with piano, acoustic guitar, alto saxophone, strings and electric bass. G minor, 4/4, medium tempo around 120 BPM.",
+  "seed": {
+    "fixed": 133
+  },
+  "temperature": {
+    "fixed": 1
+  },
+  "token_budget": {
+    "exact": 512
+  }
+}

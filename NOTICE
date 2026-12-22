@@ -1,0 +1,25 @@
+Text2midi by Open Native Engines
+
+Original ONE code is available under MIT-0. See LICENSE. The following
+components retain their own terms.
+
+The model architecture and decoder follow AMAAI Lab's Text2midi code.
+Copyright (c) 2024 AMAAI Lab. See licenses/AMAAI-MIT.txt.
+https://github.com/AMAAI-Lab/Text2midi/tree/f3245ee402b29ba00b86c6eb9813032f3f05954f
+
+The ordered REMI vocabulary and tokenizer configuration in
+assets/vocab_remi.json derive from AMAAI Lab's vocab_remi.pkl. The conversion
+removed Python objects and preserved the token IDs and configuration.
+See licenses/Apache-2.0.txt.
+https://huggingface.co/amaai-lab/text2midi/tree/9bc91479c4a9b08a9a28a7dcfb3f1a56ee2ded36
+
+The separately obtained checkpoint and FLAN-T5 resources have their own
+Apache-2.0 terms. No model weights or Google tokenizer files are included.
+https://huggingface.co/google/flan-t5-base/tree/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2
+
+Binary packages include the ONNX Runtime license and third-party notices,
+SentencePiece and its bundled notices, Rust dependency licenses and a
+CycloneDX inventory. Apple platforms use system frameworks including
+Accelerate, Metal and Metal Performance Shaders. No Apple SDK is bundled.
+The engine license makes no representation about rights to a generated
+composition or about third-party material in a prompt or output.

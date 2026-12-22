@@ -1,0 +1,10 @@
+{
+  "prompt": "A warm acoustic jazz waltz played by piano, upright bass and brushes",
+  "seed": { "fixed": 337 },
+  "token_budget": { "exact": 512 },
+  "require": [
+    { "tempo": { "exact": 120 } },
+    { "meter": { "exact": "3/4" } },
+    { "instruments": { "exact": [{ "program": 0 }, { "program": 32 }, "drums"] } }
+  ]
+}
