@@ -114,26 +114,36 @@ impl Network {
         n: usize,
         memory: &[f32],
     ) -> ort::Result<[f32; 524]> {
-        let decoder = match &mut self.decoder {
-            Decoder::Onnx(decoder) => decoder,
+        match &mut self.decoder {
+            Decoder::Onnx(session) => onnx_logits(session, tokens, n, memory),
             #[cfg(all(target_os = "macos", target_arch = "aarch64"))]
-            Decoder::Metal(decoder) => return decoder.logits(tokens, n, memory),
-        };
-        let mut mask = vec![0.0_f32; n * n];
-        for (i, row) in mask.chunks_exact_mut(n).enumerate() {
-            row[i + 1..].fill(f32::NEG_INFINITY);
+            Decoder::Metal(decoder) => decoder.logits(tokens, n, memory),
         }
-        let tokens = TensorRef::from_array_view(([tokens.len()], tokens))?;
-        let memory = TensorRef::from_array_view(([memory.len() / 1536, 1536], memory))?;
-        let mask = Tensor::from_array(([n, n], mask))?;
-        let heads = Tensor::from_array(([3], vec![-1_i64, n as i64, 96]))?;
-        let output = decoder.run(ort::inputs![tokens, memory, mask, heads])?;
-        output[0]
-            .try_extract_tensor::<f32>()?
-            .1
-            .try_into()
-            .map_err(|_| ort::Error::new("Expected 524 REMI scores"))
     }
+}
+
+/// Scores the next token with the ONNX decoder. `tokens` holds the active suffix
+/// of the prefix, `n` the full prefix length that defines the causal mask.
+fn onnx_logits(
+    session: &mut Session,
+    tokens: &[i64],
+    n: usize,
+    memory: &[f32],
+) -> ort::Result<[f32; 524]> {
+    let mut mask = vec![0.0_f32; n * n];
+    for (i, row) in mask.chunks_exact_mut(n).enumerate() {
+        row[i + 1..].fill(f32::NEG_INFINITY);
+    }
+    let tokens = TensorRef::from_array_view(([tokens.len()], tokens))?;
+    let memory = TensorRef::from_array_view(([memory.len() / 1536, 1536], memory))?;
+    let mask = Tensor::from_array(([n, n], mask))?;
+    let heads = Tensor::from_array(([3], vec![-1_i64, n as i64, 96]))?;
+    let output = session.run(ort::inputs![tokens, memory, mask, heads])?;
+    output[0]
+        .try_extract_tensor::<f32>()?
+        .1
+        .try_into()
+        .map_err(|_| ort::Error::new("Expected 524 REMI scores"))
 }
 
 /// Each self-attention head spans n consecutive 96-wide blocks. All other
