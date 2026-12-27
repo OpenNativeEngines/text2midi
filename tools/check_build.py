@@ -15,8 +15,16 @@ def check_midi(path, *checks):
     subprocess.run([sys.executable, reader, path, *checks], check=True)
 
 
-def check_case(args, name, request, expected, checks):
+def generate(args, request, name):
     report = run(args, request, name)
+    print(f"{name}: wall {report['wall_seconds']:.3f} s, load {report['load_seconds']:.3f} s, "
+          f"generation {report['generation_seconds']:.3f} s, peak RSS {report['peak_rss_bytes']} bytes",
+          flush=True)
+    return report
+
+
+def check_case(args, name, request, expected, checks):
+    report = generate(args, request, name)
     for step, (actual, wanted) in enumerate(zip(report["tokens"], expected, strict=True), 1):
         if actual != wanted:
             raise ValueError(f"{name}, token {step}: expected {wanted}, got {actual}")
@@ -40,7 +48,7 @@ def main():
         check_case(args, *case)
     for name, flag in (("trio", "--trio"), ("composition", "--jazz")):
         request = json.loads(Path(f"examples/{name}.json").read_bytes())
-        report = run(args, request, name)
+        report = generate(args, request, name)
         if name == "composition" and report["preference_score"] != {
             "strategy": "weighted", "fulfilled": 23, "total": 23
         }:

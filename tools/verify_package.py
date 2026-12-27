@@ -80,6 +80,7 @@ def verify(archive, target, root):
         library = base / next(iter(runtime.ARCHIVES[platform][2].values()))
         smoke_test(cli, library, root)
     print(f"Verified {archive.name} with ONNX Runtime {runtime.VERSION}")
+    return cli
 
 
 def smoke_test(cli, library, root):
