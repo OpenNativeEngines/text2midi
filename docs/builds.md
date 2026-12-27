@@ -103,7 +103,9 @@ with the matching filename on Linux. On Windows compare both values from
 ## Provenance
 
 The [native workflow](https://github.com/OpenNativeEngines/text2midi/blob/main/.github/workflows/native.yml)
-builds on each target, tests without weights and uploads artifacts. It checks
+builds on each target, runs model-free tests and uploads artifacts. Manual
+runs also [check x64 CPU inference](validation.md#manual-x64-cpu-regression-check)
+with the pinned files. The workflow checks
 Microsoft's signature on the prebuilt Windows and macOS libraries and verifies
 the local macOS executable signature before archiving the same binaries. For a
 `v*` tag push, a separate job checks the manifests and requests GitHub artifact

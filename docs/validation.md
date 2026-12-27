@@ -29,12 +29,14 @@ the Windows Server 2022 and Ubuntu 24.04 x64 jobs. The existing macOS job
 stays model-free. Each x64 job checks its own ZIP independently.
 
 After package upload, `tools/check_models.py` extracts and verifies that ZIP
-again, logs the highest required GLIBC symbol version per Linux binary and
+again, logs the CPU and highest required GLIBC version per Linux binary and
 downloads the files into temporary storage. It checks every size and SHA-256
 before running `tools/check_build.py` on CPU with a 90-minute step limit.
 The six 512-token sequences and MIDI event digests come from the published
 fixtures. The two controlled requests use independent MIDI checks. This
-does not run PyTorch on the host or enforce offline operation.
+does not run PyTorch on the host or enforce offline operation. Investigate
+any fixture mismatch against a reference captured on the same host before
+drawing conclusions about PyTorch parity.
 
 Inspect the job log for the first differing token (one-based) and the
 `model-check-<target>` artifact for completed JSON reports and MIDI files,

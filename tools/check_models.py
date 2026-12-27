@@ -32,7 +32,8 @@ def download(models):
         source = FLAN if name.startswith("flan-t5-base/") else AMAAI
         url = f"https://huggingface.co/{source}/{path.name}"
         subprocess.run(["curl", "--proto", "=https", "--proto-redir", "=https",
-                        "-fsSL", "--retry", "3", url, "-o", path], check=True)
+                        "-fsSL", "--retry", "3", "--retry-all-errors",
+                        "--speed-limit", "1024", "--speed-time", "60", url, "-o", path], check=True)
         if path.stat().st_size != size or runtime.checksum(path) != digest:
             raise ValueError(f"Expected {name} with {size} bytes and SHA-256 {digest}")
         print(f"Verified {name}", flush=True)
@@ -44,6 +45,8 @@ def report_glibc(binary):
     if versions:
         highest = max(versions, key=lambda version: tuple(map(int, version.split("."))))
         print(f"{binary.name} requires GLIBC_{highest}", flush=True)
+    else:
+        print(f"{binary.name} has no versioned GLIBC requirements", flush=True)
 
 
 def main():
@@ -53,8 +56,12 @@ def main():
         root = Path(temp)
         cli = verify(archive, target, root)
         if sys.platform == "linux":
+            subprocess.run(["lscpu"], check=True)
             for binary in (cli, *cli.parent.glob("*.so")):
                 report_glibc(binary)
+        elif sys.platform == "win32":
+            subprocess.run(["pwsh", "-NoProfile", "-Command", "(Get-CimInstance Win32_Processor).Name"],
+                           check=True)
         models = root / "models"
         download(models)
         subprocess.run([sys.executable, "tools/check_build.py", cli, models,
