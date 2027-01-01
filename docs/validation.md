@@ -20,6 +20,30 @@ The checkpoint already contains the encoder weights.
 | `text2midi/flan-t5-base/spiece.model` | 791656 | `d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86` |
 | `text2midi/flan-t5-base/tokenizer_config.json` | 2537 | `4c55124402e4ce48c7125d04b9af152a125eda9e7c80829f8f99f2ec69f3f68d` |
 
+## Manual x64 CPU regression check
+
+Open [Native pilot](https://github.com/OpenNativeEngines/text2midi/actions/workflows/native.yml),
+choose **Run workflow** and select the branch or tag to check. There are no
+other inputs. Only manual runs download the five files above, and only in
+the Windows Server 2022 and Ubuntu 24.04 x64 jobs. The existing macOS job
+stays model-free. Each x64 job checks its own ZIP independently.
+
+After package upload, `tools/check_models.py` extracts and verifies that ZIP
+again, logs the CPU and highest required GLIBC version per Linux binary and
+downloads the files into temporary storage. It checks every size and SHA-256
+before running `tools/check_build.py` on CPU with a 90-minute step limit.
+The six 512-token sequences and MIDI event digests come from the published
+fixtures. The two controlled requests use independent MIDI checks. This
+does not run PyTorch on the host or enforce offline operation. Investigate
+any fixture mismatch against a reference captured on the same host before
+drawing conclusions about PyTorch parity.
+
+Inspect the job log for the first differing token (one-based) and the
+`model-check-<target>` artifact for completed JSON reports and MIDI files,
+including partial results on failure. Model files are never cached or
+uploaded. Load, generation and wall times and peak process memory on shared
+runners are diagnostics only. Use the separate procedure below for benchmarks.
+
 ## Verify the loading path
 
 1. Inspect the verified [PyTorch archive layout](https://docs.pytorch.org/docs/2.8/notes/serialization.html)
